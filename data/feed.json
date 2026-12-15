@@ -1,6 +1,55 @@
 {
- "standUtc": "2026-12-02T22:01:46Z",
+ "standUtc": "2026-12-12T15:04:52Z",
  "eintraege": [
+  {
+   "zeit": "2026-12-12T15:04:52Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 12.12.2026 16:04"
+  },
+  {
+   "zeit": "2026-12-11T15:46:59Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 11.12.2026 16:46"
+  },
+  {
+   "zeit": "2026-12-10T14:50:42Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 10.12.2026 15:50"
+  },
+  {
+   "zeit": "2026-12-09T11:58:57Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 09.12.2026 12:58"
+  },
+  {
+   "zeit": "2026-12-08T11:16:12Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 08.12.2026 12:16"
+  },
+  {
+   "zeit": "2026-12-05T08:26:13Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 05.12.2026 09:26"
+  },
+  {
+   "zeit": "2026-12-04T01:28:30Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 04.12.2026 02:28"
+  },
   {
    "zeit": "2026-12-02T22:01:46Z",
    "agent": "bots",
@@ -91,55 +140,6 @@
    "label": "🤍🔥 Bot-Duo",
    "repo": "bots",
    "text": "CODEX Lauf 14.11.2026 08:00"
-  },
-  {
-   "zeit": "2026-11-13T07:17:28Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 13.11.2026 08:17"
-  },
-  {
-   "zeit": "2026-11-12T07:43:20Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 12.11.2026 08:43"
-  },
-  {
-   "zeit": "2026-11-11T07:07:47Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 11.11.2026 08:07"
-  },
-  {
-   "zeit": "2026-11-10T07:44:09Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 10.11.2026 08:44"
-  },
-  {
-   "zeit": "2026-11-07T06:35:30Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 07.11.2026 07:35"
-  },
-  {
-   "zeit": "2026-11-06T07:23:35Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 06.11.2026 08:23"
-  },
-  {
-   "zeit": "2026-11-05T07:23:50Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 05.11.2026 08:23"
   },
   {
    "zeit": "2026-07-04T09:38:47Z",
