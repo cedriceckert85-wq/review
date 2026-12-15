@@ -135,13 +135,6 @@
    "text": "CODEX Lauf 17.11.2026 09:28"
   },
   {
-   "zeit": "2026-11-14T07:00:57Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 14.11.2026 08:00"
-  },
-  {
    "zeit": "2026-07-04T09:38:47Z",
    "agent": "system",
    "label": "🛠 System",
@@ -560,6 +553,13 @@
    "label": "◆ Swing",
    "repo": "swing",
    "text": "Apple-Design + Flotten-Navigationsleiste"
+  },
+  {
+   "zeit": "2026-06-12T10:25:58Z",
+   "agent": "swing",
+   "label": "◆ Swing",
+   "repo": "swing",
+   "text": "Umstellung auf 100.000-USD-Konto: 1R = 1.000 USD, HPE-Order neu skaliert"
   }
  ]
 }
