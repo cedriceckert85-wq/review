@@ -1,7 +1,7 @@
 {
-  "datum": "2026-12-12",
+  "datum": "2026-12-15",
   "label": "live",
-  "standUhr": "07:28",
+  "standUhr": "11:44",
   "swing": null,
   "speku": null,
   "haupt": null,
@@ -9,6 +9,6 @@
   "risk": null,
   "schatten": null,
   "crypto": null,
-  "spy": -4.4,
-  "tagesgeld": 1.003
+  "spy": -5.47,
+  "tagesgeld": 1.019
 }
