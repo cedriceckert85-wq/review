@@ -1,6 +1,20 @@
 {
- "standUtc": "2026-12-15T19:50:53Z",
+ "standUtc": "2026-12-17T06:37:26Z",
  "eintraege": [
+  {
+   "zeit": "2026-12-17T06:37:26Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 17.12.2026 07:37"
+  },
+  {
+   "zeit": "2026-12-16T11:55:41Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 16.12.2026 12:55"
+  },
   {
    "zeit": "2026-12-15T19:50:53Z",
    "agent": "bots",
@@ -126,20 +140,6 @@
    "label": "🤍🔥 Bot-Duo",
    "repo": "bots",
    "text": "CODEX Lauf 19.11.2026 08:55"
-  },
-  {
-   "zeit": "2026-11-18T07:56:05Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 18.11.2026 08:56"
-  },
-  {
-   "zeit": "2026-11-17T08:28:59Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 17.11.2026 09:28"
   },
   {
    "zeit": "2026-07-04T09:38:47Z",
