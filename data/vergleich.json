@@ -1745,6 +1745,19 @@
       "crypto": 0.0,
       "spy": -1.41,
       "tagesgeld": 1.041
+    },
+    {
+      "datum": "2026-12-22",
+      "label": "22.12.",
+      "swing": 0.0,
+      "speku": 0.76,
+      "haupt": 0.33,
+      "solid": 0.53,
+      "risk": 3.36,
+      "schatten": 1.31,
+      "crypto": 0.0,
+      "spy": -1.41,
+      "tagesgeld": 1.058
     }
   ]
 }
