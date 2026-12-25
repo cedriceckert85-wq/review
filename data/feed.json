@@ -1,6 +1,13 @@
 {
- "standUtc": "2026-12-24T06:43:45Z",
+ "standUtc": "2026-12-25T06:58:11Z",
  "eintraege": [
+  {
+   "zeit": "2026-12-25T06:58:11Z",
+   "agent": "bots",
+   "label": "🤍🔥 Bot-Duo",
+   "repo": "bots",
+   "text": "CODEX Lauf 25.12.2026 07:58"
+  },
   {
    "zeit": "2026-12-24T06:43:45Z",
    "agent": "bots",
@@ -133,13 +140,6 @@
    "label": "🤍🔥 Bot-Duo",
    "repo": "bots",
    "text": "CODEX Lauf 27.11.2026 10:04"
-  },
-  {
-   "zeit": "2026-11-26T08:53:34Z",
-   "agent": "bots",
-   "label": "🤍🔥 Bot-Duo",
-   "repo": "bots",
-   "text": "CODEX Lauf 26.11.2026 09:53"
   },
   {
    "zeit": "2026-07-04T09:38:47Z",
