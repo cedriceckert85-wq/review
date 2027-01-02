@@ -1862,6 +1862,19 @@
       "crypto": 0.0,
       "spy": -1.1,
       "tagesgeld": 1.112
+    },
+    {
+      "datum": "2027-01-02",
+      "label": "02.01.",
+      "swing": 0.0,
+      "speku": 0.76,
+      "haupt": 0.33,
+      "solid": 0.53,
+      "risk": 3.36,
+      "schatten": 1.31,
+      "crypto": 0.0,
+      "spy": -1.95,
+      "tagesgeld": 1.118
     }
   ]
 }
